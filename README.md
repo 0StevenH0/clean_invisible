@@ -1,6 +1,6 @@
 # Invisible Character Cleaner
 
-A safe & simple repo-wide script for detecting and removing accidental invisible Unicode characters from source files.
+A safe & simple utility tool for repo-wide script for detecting and removing accidental invisible Unicode characters from source files.
 
 This is useful when AI-generated text or copied snippets accidentally contain characters like:
 
